@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Large data files (exceed GitHub 100MB limit)
+transactions.csv
+transactions_deduplicated.csv
+output/transactions_deduplicated.csv
+customers.csv
+output/data_quality_summary_powerbi.csv
+
+# Power BI
+*.pbix
+*.pbit
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+output/*.log

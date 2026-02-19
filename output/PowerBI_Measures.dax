@@ -1,0 +1,197 @@
+// =============================================================================
+// GLOBAL MARKET – DAX MEASURES FOR POWER BI
+// =============================================================================
+// Tables: transactions_deduplicated (fact), Stores, Products, Customers, Employees
+// Add these to a Measure Table or to the fact table. Adjust table/column names
+// if yours differ (e.g. "Transaction" vs "transactions_deduplicated").
+//
+// PREREQUISITES:
+// 1. Relationships: Stores, Products, Customers, Employees → transactions_deduplicated (many side).
+// 2. Optional – Cost on transactions_deduplicated: add column
+//      Cost = transactions_deduplicated[Quantity] * RELATED( Products[Production Cost] )
+//    so Total Cost / Gross Margin / Profit per Employee work.
+// 3. Optional – Calendar: create a Date table and relate to transactions_deduplicated[Date].
+//    (See CALCULATE TABLE snippet below for a basic Calendar.)
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. REVENUE & RETURNS
+// -----------------------------------------------------------------------------
+
+Net Revenue =
+SUM( transactions_deduplicated[Line Total] )
+
+Gross Revenue =
+CALCULATE(
+    SUM( transactions_deduplicated[Line Total] ),
+    transactions_deduplicated[Line Total] >= 0
+)
+
+Returns =
+CALCULATE(
+    SUM( transactions_deduplicated[Line Total] ),
+    transactions_deduplicated[Line Total] < 0
+)
+
+// -----------------------------------------------------------------------------
+// 2. QUANTITY & UNITS
+// -----------------------------------------------------------------------------
+
+Units Sold =
+SUM( transactions_deduplicated[Quantity] )
+
+Distinct Invoices =
+DISTINCTCOUNT( transactions_deduplicated[Invoice ID] )
+
+Distinct Products Sold =
+DISTINCTCOUNT( transactions_deduplicated[Product ID] )
+
+// -----------------------------------------------------------------------------
+// 3. COST & MARGIN (requires Production Cost on Products, related to transactions_deduplicated)
+// -----------------------------------------------------------------------------
+// If you have a calculated column on transactions_deduplicated: Cost = [Quantity] * RELATED(Products[Production Cost])
+// Then use the measures below. Otherwise add that column first.
+
+Total Cost =
+SUM( transactions_deduplicated[Cost] )
+// If no Cost column: use below instead (slower):
+// Total Cost = SUMX( transactions_deduplicated, transactions_deduplicated[Quantity] * RELATED( Products[Production Cost] ) )
+
+Gross Margin =
+[Net Revenue] - [Total Cost]
+
+Gross Margin % =
+DIVIDE( [Gross Margin], [Net Revenue], 0 )
+
+// -----------------------------------------------------------------------------
+// 4. STORE / MANAGER PERFORMANCE (filter by Store or Country)
+// -----------------------------------------------------------------------------
+// Number of Employees comes from Stores (one row per store).
+
+Revenue per Employee =
+DIVIDE(
+    [Net Revenue],
+    SUM( Stores[Number of Employees] ),
+    0
+)
+
+// Profit per Employee (needs Total Cost / Gross Margin)
+Profit per Employee =
+DIVIDE(
+    [Gross Margin],
+    SUM( Stores[Number of Employees] ),
+    0
+)
+
+// -----------------------------------------------------------------------------
+// 5. DISCOUNTS
+// -----------------------------------------------------------------------------
+
+Revenue with Discount =
+CALCULATE(
+    [Net Revenue],
+    transactions_deduplicated[Discount] > 0
+)
+
+Revenue without Discount =
+CALCULATE(
+    [Net Revenue],
+    transactions_deduplicated[Discount] = 0
+    || ISBLANK( transactions_deduplicated[Discount] )
+)
+
+Avg Discount % =
+AVERAGE( transactions_deduplicated[Discount] )
+
+Discount Depth % =
+FORMAT( [Avg Discount %], "0%" )
+
+// -----------------------------------------------------------------------------
+// 6. TIME INTELLIGENCE
+// -----------------------------------------------------------------------------
+// No Calendar table – uses transactions_deduplicated[Date] directly.
+
+Net Revenue YTD =
+TOTALYTD( [Net Revenue], transactions_deduplicated[Date] )
+
+Net Revenue Prior Year =
+CALCULATE( [Net Revenue], SAMEPERIODLASTYEAR( transactions_deduplicated[Date] ) )
+
+// Option A: If you add a Calendar table later (relationship Calendar[Date] → transactions_deduplicated[Date]):
+// Net Revenue YTD = TOTALYTD( [Net Revenue], 'Calendar'[Date] )
+// Net Revenue Prior Year = CALCULATE( [Net Revenue], SAMEPERIODLASTYEAR( 'Calendar'[Date] ) )
+
+Net Revenue YoY % =
+VAR Py = [Net Revenue Prior Year]
+RETURN
+    IF( NOT ISBLANK( Py ), DIVIDE( [Net Revenue] - Py, Py, 0 ), BLANK() )
+
+// -----------------------------------------------------------------------------
+// 7. SEASONALITY (by Month)
+// -----------------------------------------------------------------------------
+// Use with a Calendar that has Month/MonthName or with FORMAT( transactions_deduplicated[Date], "MMMM" ).
+
+Net Revenue by Month =
+[Net Revenue]
+// Slice or axis by Calendar[MonthName] or FORMAT( transactions_deduplicated[Date], "MMMM" )
+
+// -----------------------------------------------------------------------------
+// 8. RANKING & CONTEXT
+// -----------------------------------------------------------------------------
+
+Net Revenue Rank by Store =
+IF(
+    HASONEVALUE( Stores[Store ID] ),
+    RANKX( ALL( Stores[Store ID] ), [Net Revenue],, DESC, Dense ),
+    BLANK()
+)
+
+Net Revenue Rank by Country =
+IF(
+    HASONEVALUE( Stores[Country] ),
+    RANKX( ALL( Stores[Country] ), [Net Revenue],, DESC, Dense ),
+    BLANK()
+)
+
+// -----------------------------------------------------------------------------
+// 9. FORMATTED DISPLAY MEASURES (use in cards/tables)
+// -----------------------------------------------------------------------------
+
+Net Revenue Fmt =
+FORMAT( [Net Revenue], "#,##0.00" )
+
+Gross Margin % Fmt =
+FORMAT( [Gross Margin %], "0.0%" )
+
+// -----------------------------------------------------------------------------
+// 10. CUSTOMER & PRODUCT CONTEXT
+// -----------------------------------------------------------------------------
+
+Distinct Customers =
+DISTINCTCOUNT( transactions_deduplicated[Customer ID] )
+
+Revenue per Customer =
+DIVIDE( [Net Revenue], [Distinct Customers], 0 )
+
+Avg Basket Size =
+DIVIDE( [Net Revenue], [Distinct Invoices], 0 )
+
+
+// =============================================================================
+// OPTIONAL: CALCULATED TABLE – Calendar (for time intelligence)
+// =============================================================================
+// In Power BI: Modeling → New Table, paste the below. Then create relationship
+// Calendar[Date] → transactions_deduplicated[Date] (Calendar on 1 side).
+//
+// Calendar =
+// ADDCOLUMNS(
+//     CALENDAR(
+//         DATE( YEAR( MIN( transactions_deduplicated[Date] ) ), 1, 1 ),
+//         DATE( YEAR( MAX( transactions_deduplicated[Date] ) ), 12, 31 )
+//     ),
+//     "Year",  YEAR( [Date] ),
+//     "Month", MONTH( [Date] ),
+//     "MonthName", FORMAT( [Date], "MMMM" ),
+//     "Quarter", "Q" & QUARTER( [Date] ),
+//     "YearMonth", FORMAT( [Date], "YYYY-MM" )
+// )

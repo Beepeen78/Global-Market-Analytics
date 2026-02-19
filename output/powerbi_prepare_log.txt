@@ -1,0 +1,9 @@
+Prepare data for Power BI – 2026-02-10 19:48
+
+Loading transactions (chunked)...
+  Loaded 6,416,827 rows.
+Removing duplicates on (Invoice ID, Line), keeping first...
+  Removed 22,312 duplicate rows.
+  Output rows: 6,394,515
+Writing deduplicated transactions to CSV...
+  Saved: D:\dataset\global market\output\transactions_deduplicated.csv

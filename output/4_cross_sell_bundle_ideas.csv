@@ -1,0 +1,201 @@
+Product_A,Product_B,Cat_A,Sub_A,Cat_B,Sub_B,Country,Count,Avg_Revenue,Bundle_Idea,Estimated_Bundle_Uplift_Pct,Estimated_Revenue_Lift
+7425,8129,Masculine,Shirts,Masculine,Suits and Blazers,United States,2,245.095,Bundle: Masculine + Masculine,0.05,24.509500000000003
+4609,4865,Feminine,Skirts and Shorts,Feminine,Dresses and Jumpsuits,Portugal,2,0.0,Bundle: Feminine + Feminine,0.05,0.0
+8716,8740,Feminine,Pants and Jeans,Feminine,Shirts and Blouses,United States,2,218.3,Bundle: Feminine + Feminine,0.05,21.830000000000002
+6191,7439,Feminine,Dresses and Jumpsuits,Feminine,Dresses and Jumpsuits,Portugal,2,541.5,Bundle: Feminine + Feminine,0.05,54.150000000000006
+6196,8475,Feminine,Suits and Sets,Children,Pajamas,中国,2,595.75,Bundle: Feminine + Children,0.05,59.575
+7829,8895,Feminine,Dresses and Jumpsuits,Feminine,Dresses and Jumpsuits,France,2,15.625,Bundle: Feminine + Feminine,0.05,1.5625
+8175,8475,Feminine,Accessories,Children,Pajamas,中国,2,595.75,Bundle: Feminine + Children,0.05,59.575
+6965,7986,Children,Coats,Feminine,Shirts and Blouses,Deutschland,2,109.305,Bundle: Children + Feminine,0.05,10.930500000000002
+6954,8228,Masculine,Coats and Blazers,Masculine,Coats and Blazers,United States,2,123.375,Bundle: Masculine + Masculine,0.05,12.3375
+6229,8843,Masculine,Shirts,Feminine,Dresses and Jumpsuits,United Kingdom,2,81.17,Bundle: Masculine + Feminine,0.05,8.117
+4814,5111,Feminine,Shirts and Blouses,Masculine,Shirts,España,2,0.0,Bundle: Feminine + Masculine,0.05,0.0
+6974,8574,Feminine,Pants and Jeans,Masculine,Accessories,Deutschland,2,212.0,Bundle: Feminine + Masculine,0.05,21.200000000000003
+6801,7081,Masculine,Shirts,Feminine,Sportswear,United States,2,230.5,Bundle: Masculine + Feminine,0.05,23.05
+3941,5918,Masculine,Shirts,Masculine,Pants and Jeans,Deutschland,2,125.25,Bundle: Masculine + Masculine,0.05,12.525
+3628,4221,Masculine,T-shirts and Polos,Feminine,Sportswear,中国,2,2002.875,Bundle: Masculine + Feminine,0.05,200.28750000000002
+4814,5441,Feminine,Shirts and Blouses,Feminine,Skirts and Shorts,España,2,0.0,Bundle: Feminine + Feminine,0.05,0.0
+6029,6196,Children,Coats,Feminine,Suits and Sets,中国,2,595.75,Bundle: Children + Feminine,0.05,59.575
+7907,8388,Feminine,Dresses and Jumpsuits,Masculine,Pants and Jeans,United States,2,123.375,Bundle: Feminine + Masculine,0.05,12.3375
+6228,7768,Masculine,T-shirts and Polos,Masculine,Accessories,United States,2,371.75,Bundle: Masculine + Masculine,0.05,37.175000000000004
+3613,3863,Children,Pajamas,Masculine,Shirts,中国,2,1803.1399999999999,Bundle: Children + Masculine,0.05,180.314
+3097,5066,Feminine,Dresses and Jumpsuits,Children,"Girl and Boy (1-5 years, 6-14 years)",中国,2,1321.265,Bundle: Feminine + Children,0.05,132.12650000000002
+6855,8656,Masculine,Suits and Blazers,Children,Sweaters,United States,2,301.55,Bundle: Masculine + Children,0.05,30.155
+6824,7906,Masculine,Coats and Blazers,Feminine,Sweaters and Knitwear,Portugal,2,148.97,Bundle: Masculine + Feminine,0.05,14.897
+8282,8764,Masculine,T-shirts and Polos,Feminine,Sweaters and Knitwear,España,2,-70.25,Bundle: Masculine + Feminine,0.05,-7.025
+6907,8725,Masculine,Suits and Blazers,Masculine,Shirts,United States,2,456.15,Bundle: Masculine + Masculine,0.05,45.615
+7906,8026,Feminine,Sweaters and Knitwear,Masculine,Sportswear,中国,2,2865.65,Bundle: Feminine + Masculine,0.05,286.565
+6029,8175,Children,Coats,Feminine,Accessories,中国,2,595.75,Bundle: Children + Feminine,0.05,59.575
+6029,8475,Children,Coats,Children,Pajamas,中国,2,595.75,Bundle: Children + Children,0.05,59.575
+7736,8847,Masculine,T-shirts and Polos,Feminine,Skirts and Shorts,France,2,0.0,Bundle: Masculine + Feminine,0.05,0.0
+3581,4609,Masculine,Underwear and Pajamas,Feminine,Skirts and Shorts,Portugal,2,0.0,Bundle: Masculine + Feminine,0.05,0.0
+3581,4865,Masculine,Underwear and Pajamas,Feminine,Dresses and Jumpsuits,Portugal,2,0.0,Bundle: Masculine + Feminine,0.05,0.0
+6271,8691,Feminine,T-shirts and Tops,Feminine,Skirts and Shorts,Deutschland,2,163.75,Bundle: Feminine + Feminine,0.05,16.375
+8442,8769,Masculine,Sportswear,Feminine,Skirts and Shorts,United States,2,201.625,Bundle: Masculine + Feminine,0.05,20.1625
+7025,8942,Feminine,T-shirts and Tops,Children,Sweaters,United States,2,205.0,Bundle: Feminine + Children,0.05,20.5
+6196,8175,Feminine,Suits and Sets,Feminine,Accessories,中国,2,595.75,Bundle: Feminine + Feminine,0.05,59.575
+6696,8035,Masculine,T-shirts and Polos,Feminine,Coats and Blazers,Deutschland,2,-88.5,Bundle: Masculine + Feminine,0.05,-8.85
+6896,7935,Feminine,Pants and Jeans,Feminine,T-shirts and Tops,Deutschland,2,0.0,Bundle: Feminine + Feminine,0.05,0.0
+3229,5649,Feminine,T-shirts and Tops,Feminine,Skirts and Shorts,France,2,-208.5,Bundle: Feminine + Feminine,0.05,-20.85
+5111,5441,Masculine,Shirts,Feminine,Skirts and Shorts,España,2,0.0,Bundle: Masculine + Feminine,0.05,0.0
+9835,10416,Feminine,Skirts and Shorts,Masculine,Pants and Jeans,España,2,71.25,Bundle: Feminine + Masculine,0.05,7.125
+9835,10805,Feminine,Skirts and Shorts,Masculine,Shirts,España,2,71.25,Bundle: Feminine + Masculine,0.05,7.125
+9835,11227,Feminine,Skirts and Shorts,Children,Baby (0-12 months),España,2,71.25,Bundle: Feminine + Children,0.05,7.125
+10061,11328,Children,Pajamas,Masculine,Sportswear,中国,2,2856.0,Bundle: Children + Masculine,0.05,285.6
+10416,10805,Masculine,Pants and Jeans,Masculine,Shirts,España,2,71.25,Bundle: Masculine + Masculine,0.05,7.125
+10416,11227,Masculine,Pants and Jeans,Children,Baby (0-12 months),España,2,71.25,Bundle: Masculine + Children,0.05,7.125
+10664,10908,Feminine,Shirts and Blouses,Masculine,T-shirts and Polos,United States,2,0.0,Bundle: Feminine + Masculine,0.05,0.0
+10805,11227,Masculine,Shirts,Children,Baby (0-12 months),España,2,71.25,Bundle: Masculine + Children,0.05,7.125
+10807,11426,Masculine,Suits and Blazers,Masculine,Coats and Blazers,中国,2,2466.75,Bundle: Masculine + Masculine,0.05,246.675
+10999,11911,Feminine,Coats and Blazers,Feminine,Dresses and Jumpsuits,United States,2,227.74,Bundle: Feminine + Feminine,0.05,22.774
+12031,12407,Masculine,Underwear and Pajamas,Feminine,T-shirts and Tops,United States,2,32.75,Bundle: Masculine + Feminine,0.05,3.2750000000000004
+12031,13417,Masculine,Underwear and Pajamas,Feminine,Coats and Blazers,United States,2,32.75,Bundle: Masculine + Feminine,0.05,3.2750000000000004
+12031,14245,Masculine,Underwear and Pajamas,Children,Coats,United States,2,32.75,Bundle: Masculine + Children,0.05,3.2750000000000004
+12031,14500,Masculine,Underwear and Pajamas,Masculine,Sportswear,United States,2,32.75,Bundle: Masculine + Masculine,0.05,3.2750000000000004
+12031,14915,Masculine,Underwear and Pajamas,Masculine,Suits and Blazers,United States,2,32.75,Bundle: Masculine + Masculine,0.05,3.2750000000000004
+12056,12902,Masculine,Sportswear,Feminine,Pants and Jeans,Deutschland,2,192.875,Bundle: Masculine + Feminine,0.05,19.2875
+12068,13632,Feminine,Shirts and Blouses,Feminine,Suits and Sets,United States,2,242.25,Bundle: Feminine + Feminine,0.05,24.225
+12105,12833,Masculine,Shirts,Masculine,Shirts,United Kingdom,2,-12.93,Bundle: Masculine + Masculine,0.05,-1.2930000000000001
+12105,12970,Masculine,Shirts,Children,"Girl and Boy (1-5 years, 6-14 years)",United Kingdom,2,-12.93,Bundle: Masculine + Children,0.05,-1.2930000000000001
+12303,14209,Feminine,T-shirts and Tops,Masculine,Sweaters and Sweatshirts,Portugal,2,33.075,Bundle: Feminine + Masculine,0.05,3.3075000000000006
+12303,14676,Feminine,T-shirts and Tops,Masculine,Coats and Blazers,Portugal,2,33.075,Bundle: Feminine + Masculine,0.05,3.3075000000000006
+12407,13417,Feminine,T-shirts and Tops,Feminine,Coats and Blazers,United States,2,32.75,Bundle: Feminine + Feminine,0.05,3.2750000000000004
+12407,14245,Feminine,T-shirts and Tops,Children,Coats,United States,2,32.75,Bundle: Feminine + Children,0.05,3.2750000000000004
+12407,14500,Feminine,T-shirts and Tops,Masculine,Sportswear,United States,2,32.75,Bundle: Feminine + Masculine,0.05,3.2750000000000004
+12407,14915,Feminine,T-shirts and Tops,Masculine,Suits and Blazers,United States,2,32.75,Bundle: Feminine + Masculine,0.05,3.2750000000000004
+12642,13316,Feminine,Pants and Jeans,Feminine,Shirts and Blouses,中国,2,823.29,Bundle: Feminine + Feminine,0.05,82.32900000000001
+12695,14628,Feminine,Skirts and Shorts,Masculine,Pants and Jeans,Deutschland,2,0.0,Bundle: Feminine + Masculine,0.05,0.0
+12833,12970,Masculine,Shirts,Children,"Girl and Boy (1-5 years, 6-14 years)",United Kingdom,2,-12.93,Bundle: Masculine + Children,0.05,-1.2930000000000001
+12834,12905,Masculine,Pants and Jeans,Feminine,Sportswear,France,2,0.0,Bundle: Masculine + Feminine,0.05,0.0
+13012,13372,Masculine,Coats and Blazers,Feminine,Suits and Sets,中国,2,151.5,Bundle: Masculine + Feminine,0.05,15.15
+13012,14254,Masculine,Coats and Blazers,Feminine,Pants and Jeans,中国,2,151.5,Bundle: Masculine + Feminine,0.05,15.15
+13012,14420,Masculine,Coats and Blazers,Masculine,Pants and Jeans,中国,2,151.5,Bundle: Masculine + Masculine,0.05,15.15
+13020,13839,Masculine,Accessories,Feminine,Skirts and Shorts,United States,2,114.375,Bundle: Masculine + Feminine,0.05,11.4375
+13159,14208,Feminine,Dresses and Jumpsuits,Masculine,Coats and Blazers,United States,2,0.0,Bundle: Feminine + Masculine,0.05,0.0
+13239,14338,Feminine,T-shirts and Tops,Masculine,Coats and Blazers,United States,2,165.5,Bundle: Feminine + Masculine,0.05,16.55
+13367,14509,Feminine,Dresses and Jumpsuits,Feminine,Coats and Blazers,España,2,230.5,Bundle: Feminine + Feminine,0.05,23.05
+13372,14254,Feminine,Suits and Sets,Feminine,Pants and Jeans,中国,2,151.5,Bundle: Feminine + Feminine,0.05,15.15
+13372,14420,Feminine,Suits and Sets,Masculine,Pants and Jeans,中国,2,151.5,Bundle: Feminine + Masculine,0.05,15.15
+13417,14245,Feminine,Coats and Blazers,Children,Coats,United States,2,32.75,Bundle: Feminine + Children,0.05,3.2750000000000004
+13417,14500,Feminine,Coats and Blazers,Masculine,Sportswear,United States,2,32.75,Bundle: Feminine + Masculine,0.05,3.2750000000000004
+13417,14915,Feminine,Coats and Blazers,Masculine,Suits and Blazers,United States,2,32.75,Bundle: Feminine + Masculine,0.05,3.2750000000000004
+13511,14443,Masculine,Suits and Blazers,Masculine,Sweaters and Sweatshirts,中国,2,229.6500000000001,Bundle: Masculine + Masculine,0.05,22.96500000000001
+14135,14174,Masculine,Suits and Blazers,Feminine,Shirts and Blouses,中国,2,-1369.975,Bundle: Masculine + Feminine,0.05,-136.9975
+14209,14676,Masculine,Sweaters and Sweatshirts,Masculine,Coats and Blazers,Portugal,2,33.075,Bundle: Masculine + Masculine,0.05,3.3075000000000006
+14245,14500,Children,Coats,Masculine,Sportswear,United States,2,32.75,Bundle: Children + Masculine,0.05,3.2750000000000004
+14245,14915,Children,Coats,Masculine,Suits and Blazers,United States,2,32.75,Bundle: Children + Masculine,0.05,3.2750000000000004
+14254,14420,Feminine,Pants and Jeans,Masculine,Pants and Jeans,中国,2,151.5,Bundle: Feminine + Masculine,0.05,15.15
+14445,14776,Masculine,Shirts,Feminine,Suits and Sets,中国,2,1209.625,Bundle: Masculine + Feminine,0.05,120.9625
+14500,14915,Masculine,Sportswear,Masculine,Suits and Blazers,United States,2,32.75,Bundle: Masculine + Masculine,0.05,3.2750000000000004
+14514,14911,Feminine,Pants and Jeans,Masculine,Sweaters and Sweatshirts,中国,2,1023.575,Bundle: Feminine + Masculine,0.05,102.35750000000002
+25,2534,Children,Pajamas,Masculine,Coats and Blazers,United States,1,336.0,Bundle: Children + Masculine,0.05,16.8
+25,2683,Children,Pajamas,Feminine,T-shirts and Tops,United States,1,336.0,Bundle: Children + Feminine,0.05,16.8
+25,2928,Children,Pajamas,Masculine,Pants and Jeans,United States,1,336.0,Bundle: Children + Masculine,0.05,16.8
+26,836,Children,Accessories,Feminine,Shirts and Blouses,France,1,-143.15,Bundle: Children + Feminine,0.05,-7.157500000000001
+26,1030,Children,Accessories,Masculine,Pants and Jeans,France,1,-143.15,Bundle: Children + Masculine,0.05,-7.157500000000001
+28,391,Feminine,Sweaters and Knitwear,Feminine,Coats and Blazers,Portugal,1,69.51,Bundle: Feminine + Feminine,0.05,3.4755000000000003
+28,550,Feminine,Sweaters and Knitwear,Feminine,Shirts and Blouses,France,1,169.4,Bundle: Feminine + Feminine,0.05,8.47
+28,1566,Feminine,Sweaters and Knitwear,Feminine,Pants and Jeans,France,1,169.4,Bundle: Feminine + Feminine,0.05,8.47
+28,1688,Feminine,Sweaters and Knitwear,Children,Sweaters,Portugal,1,69.51,Bundle: Feminine + Children,0.05,3.4755000000000003
+28,2182,Feminine,Sweaters and Knitwear,Children,Sweaters,France,1,169.4,Bundle: Feminine + Children,0.05,8.47
+28,2659,Feminine,Sweaters and Knitwear,Feminine,Skirts and Shorts,Portugal,1,64.05,Bundle: Feminine + Feminine,0.05,3.2025
+37,1954,Feminine,Accessories,Feminine,Shirts and Blouses,Portugal,1,31.5,Bundle: Feminine + Feminine,0.05,1.5750000000000002
+39,1222,Masculine,Sweaters and Sweatshirts,Children,Accessories,Deutschland,1,193.89999999999998,Bundle: Masculine + Children,0.05,9.695
+39,2707,Masculine,Sweaters and Sweatshirts,Feminine,Dresses and Jumpsuits,Deutschland,1,193.89999999999998,Bundle: Masculine + Feminine,0.05,9.695
+41,789,Masculine,Shirts,Feminine,Sportswear,Deutschland,1,206.01,Bundle: Masculine + Feminine,0.05,10.3005
+41,856,Masculine,Shirts,Children,Sweaters,Deutschland,1,206.01,Bundle: Masculine + Children,0.05,10.3005
+41,1006,Masculine,Shirts,Masculine,Sportswear,中国,1,353.0,Bundle: Masculine + Masculine,0.05,17.650000000000002
+41,1015,Masculine,Shirts,Feminine,Coats and Blazers,Deutschland,1,206.01,Bundle: Masculine + Feminine,0.05,10.3005
+41,1662,Masculine,Shirts,Children,Sweaters,Deutschland,1,206.01,Bundle: Masculine + Children,0.05,10.3005
+41,1864,Masculine,Shirts,Masculine,Sportswear,France,1,86.45,Bundle: Masculine + Masculine,0.05,4.322500000000001
+41,2300,Masculine,Shirts,Masculine,Coats and Blazers,Deutschland,1,206.01,Bundle: Masculine + Masculine,0.05,10.3005
+41,2493,Masculine,Shirts,Children,Coats,Deutschland,1,206.01,Bundle: Masculine + Children,0.05,10.3005
+41,2557,Masculine,Shirts,Feminine,Sportswear,France,1,86.45,Bundle: Masculine + Feminine,0.05,4.322500000000001
+42,65,Masculine,Pants and Jeans,Masculine,Sweaters and Sweatshirts,España,1,130.27,Bundle: Masculine + Masculine,0.05,6.5135000000000005
+42,528,Masculine,Pants and Jeans,Feminine,Suits and Sets,España,1,130.27,Bundle: Masculine + Feminine,0.05,6.5135000000000005
+42,1607,Masculine,Pants and Jeans,Children,Baby (0-12 months),United Kingdom,1,275.0,Bundle: Masculine + Children,0.05,13.75
+42,2035,Masculine,Pants and Jeans,Feminine,Skirts and Shorts,中国,1,384.5,Bundle: Masculine + Feminine,0.05,19.225
+42,2128,Masculine,Pants and Jeans,Children,"Girl and Boy (1-5 years, 6-14 years)",United Kingdom,1,275.0,Bundle: Masculine + Children,0.05,13.75
+42,2160,Masculine,Pants and Jeans,Feminine,Sweaters and Knitwear,United Kingdom,1,275.0,Bundle: Masculine + Feminine,0.05,13.75
+42,2192,Masculine,Pants and Jeans,Feminine,Suits and Sets,United Kingdom,1,275.0,Bundle: Masculine + Feminine,0.05,13.75
+42,2540,Masculine,Pants and Jeans,Masculine,Sportswear,United Kingdom,1,275.0,Bundle: Masculine + Masculine,0.05,13.75
+42,2865,Masculine,Pants and Jeans,Feminine,T-shirts and Tops,中国,1,338.0,Bundle: Masculine + Feminine,0.05,16.900000000000002
+44,92,Masculine,Sportswear,Masculine,T-shirts and Polos,Deutschland,1,152.04,Bundle: Masculine + Masculine,0.05,7.602
+44,686,Masculine,Sportswear,Feminine,Lingerie and Pajamas,Portugal,1,147.7,Bundle: Masculine + Feminine,0.05,7.385
+44,925,Masculine,Sportswear,Masculine,Shirts,Deutschland,1,152.04,Bundle: Masculine + Masculine,0.05,7.602
+44,1318,Masculine,Sportswear,Masculine,Sportswear,Portugal,1,147.7,Bundle: Masculine + Masculine,0.05,7.385
+44,1636,Masculine,Sportswear,Children,Sweaters,Deutschland,1,152.04,Bundle: Masculine + Children,0.05,7.602
+44,1677,Masculine,Sportswear,Masculine,Sweaters and Sweatshirts,Deutschland,1,152.04,Bundle: Masculine + Masculine,0.05,7.602
+44,1715,Masculine,Sportswear,Children,Pajamas,Portugal,1,147.7,Bundle: Masculine + Children,0.05,7.385
+44,1798,Masculine,Sportswear,Feminine,Shirts and Blouses,Portugal,1,147.7,Bundle: Masculine + Feminine,0.05,7.385
+44,2011,Masculine,Sportswear,Feminine,Sportswear,Deutschland,1,152.04,Bundle: Masculine + Feminine,0.05,7.602
+44,2535,Masculine,Sportswear,Masculine,Sweaters and Sweatshirts,Deutschland,1,152.04,Bundle: Masculine + Masculine,0.05,7.602
+44,2865,Masculine,Sportswear,Feminine,T-shirts and Tops,Portugal,1,147.7,Bundle: Masculine + Feminine,0.05,7.385
+46,116,Masculine,Accessories,Masculine,Coats and Blazers,Portugal,1,89.74000000000001,Bundle: Masculine + Masculine,0.05,4.487000000000001
+46,1743,Masculine,Accessories,Feminine,Coats and Blazers,Portugal,1,89.74000000000001,Bundle: Masculine + Feminine,0.05,4.487000000000001
+49,230,Children,Coats,Children,"Girl and Boy (1-5 years, 6-14 years)",United States,1,-186.3,Bundle: Children + Children,0.05,-9.315000000000001
+49,444,Children,Coats,Feminine,Sweaters and Knitwear,United States,1,-186.3,Bundle: Children + Feminine,0.05,-9.315000000000001
+49,612,Children,Coats,Masculine,T-shirts and Polos,United States,1,-186.3,Bundle: Children + Masculine,0.05,-9.315000000000001
+49,1287,Children,Coats,Masculine,Sweaters and Sweatshirts,United States,1,-186.3,Bundle: Children + Masculine,0.05,-9.315000000000001
+49,1615,Children,Coats,Feminine,Dresses and Jumpsuits,Deutschland,1,128.45,Bundle: Children + Feminine,0.05,6.422499999999999
+49,1921,Children,Coats,Children,Coats,United States,1,-186.3,Bundle: Children + Children,0.05,-9.315000000000001
+49,2360,Children,Coats,Masculine,Accessories,United States,1,-186.3,Bundle: Children + Masculine,0.05,-9.315000000000001
+50,850,Children,Sweaters,Masculine,Sportswear,United States,1,288.5,Bundle: Children + Masculine,0.05,14.425
+50,1057,Children,Sweaters,Masculine,Suits and Blazers,United States,1,288.5,Bundle: Children + Masculine,0.05,14.425
+50,1256,Children,Sweaters,Feminine,Suits and Sets,United States,1,288.5,Bundle: Children + Feminine,0.05,14.425
+50,1924,Children,Sweaters,Children,Accessories,United States,1,288.5,Bundle: Children + Children,0.05,14.425
+50,1942,Children,Sweaters,Masculine,Sportswear,United States,1,288.5,Bundle: Children + Masculine,0.05,14.425
+50,2072,Children,Sweaters,Masculine,Sportswear,United States,1,288.5,Bundle: Children + Masculine,0.05,14.425
+53,327,Feminine,Coats and Blazers,Masculine,Shirts,Deutschland,1,54.31999999999999,Bundle: Feminine + Masculine,0.05,2.7159999999999997
+53,730,Feminine,Coats and Blazers,Feminine,Sweaters and Knitwear,United States,1,60.3,Bundle: Feminine + Feminine,0.05,3.015
+53,1624,Feminine,Coats and Blazers,Masculine,Coats and Blazers,中国,1,785.0,Bundle: Feminine + Masculine,0.05,39.25
+54,680,Feminine,Sweaters and Knitwear,Feminine,Shirts and Blouses,Portugal,1,361.55,Bundle: Feminine + Feminine,0.05,18.0775
+54,847,Feminine,Sweaters and Knitwear,Masculine,Shirts,Portugal,1,361.55,Bundle: Feminine + Masculine,0.05,18.0775
+54,1078,Feminine,Sweaters and Knitwear,Masculine,Coats and Blazers,Portugal,1,361.55,Bundle: Feminine + Masculine,0.05,18.0775
+54,1904,Feminine,Sweaters and Knitwear,Feminine,Pants and Jeans,Portugal,1,361.55,Bundle: Feminine + Feminine,0.05,18.0775
+54,2643,Feminine,Sweaters and Knitwear,Masculine,Suits and Blazers,Portugal,1,361.55,Bundle: Feminine + Masculine,0.05,18.0775
+54,2864,Feminine,Sweaters and Knitwear,Feminine,Shirts and Blouses,Portugal,1,361.55,Bundle: Feminine + Feminine,0.05,18.0775
+55,1339,Feminine,Dresses and Jumpsuits,Masculine,Sweaters and Sweatshirts,España,1,199.15,Bundle: Feminine + Masculine,0.05,9.957500000000001
+55,1550,Feminine,Dresses and Jumpsuits,Masculine,Pants and Jeans,España,1,199.15,Bundle: Feminine + Masculine,0.05,9.957500000000001
+55,2575,Feminine,Dresses and Jumpsuits,Feminine,Coats and Blazers,España,1,199.15,Bundle: Feminine + Feminine,0.05,9.957500000000001
+57,753,Feminine,T-shirts and Tops,Children,Pajamas,United Kingdom,1,29.0,Bundle: Feminine + Children,0.05,1.4500000000000002
+58,1025,Feminine,Pants and Jeans,Feminine,Accessories,Portugal,1,117.6,Bundle: Feminine + Feminine,0.05,5.88
+58,1642,Feminine,Pants and Jeans,Feminine,Shirts and Blouses,Portugal,1,117.6,Bundle: Feminine + Feminine,0.05,5.88
+62,846,Feminine,Lingerie and Pajamas,Masculine,T-shirts and Polos,Deutschland,1,80.5,Bundle: Feminine + Masculine,0.05,4.025
+65,195,Masculine,Sweaters and Sweatshirts,Masculine,Sweaters and Sweatshirts,United Kingdom,1,152.0,Bundle: Masculine + Masculine,0.05,7.6000000000000005
+65,220,Masculine,Sweaters and Sweatshirts,Masculine,Coats and Blazers,United Kingdom,1,152.0,Bundle: Masculine + Masculine,0.05,7.6000000000000005
+65,274,Masculine,Sweaters and Sweatshirts,Masculine,T-shirts and Polos,France,1,48.72,Bundle: Masculine + Masculine,0.05,2.436
+65,528,Masculine,Sweaters and Sweatshirts,Feminine,Suits and Sets,España,1,130.27,Bundle: Masculine + Feminine,0.05,6.5135000000000005
+65,974,Masculine,Sweaters and Sweatshirts,Masculine,Coats and Blazers,United Kingdom,1,152.0,Bundle: Masculine + Masculine,0.05,7.6000000000000005
+65,2490,Masculine,Sweaters and Sweatshirts,Masculine,Accessories,United States,1,78.0,Bundle: Masculine + Masculine,0.05,3.9000000000000004
+65,2635,Masculine,Sweaters and Sweatshirts,Feminine,Sportswear,United States,1,78.0,Bundle: Masculine + Feminine,0.05,3.9000000000000004
+65,2828,Masculine,Sweaters and Sweatshirts,Masculine,Accessories,France,1,48.72,Bundle: Masculine + Masculine,0.05,2.436
+65,2880,Masculine,Sweaters and Sweatshirts,Masculine,Accessories,United Kingdom,1,152.0,Bundle: Masculine + Masculine,0.05,7.6000000000000005
+65,2963,Masculine,Sweaters and Sweatshirts,Children,Pajamas,United Kingdom,1,152.0,Bundle: Masculine + Children,0.05,7.6000000000000005
+66,513,Masculine,T-shirts and Polos,Masculine,Underwear and Pajamas,France,1,44.1,Bundle: Masculine + Masculine,0.05,2.205
+68,223,Masculine,Pants and Jeans,Masculine,Shirts,France,1,82.6,Bundle: Masculine + Masculine,0.05,4.13
+68,399,Masculine,Pants and Jeans,Feminine,Sportswear,France,1,82.6,Bundle: Masculine + Feminine,0.05,4.13
+69,1015,Masculine,Suits and Blazers,Feminine,Coats and Blazers,United Kingdom,1,157.0,Bundle: Masculine + Feminine,0.05,7.8500000000000005
+69,1366,Masculine,Suits and Blazers,Masculine,T-shirts and Polos,United Kingdom,1,157.0,Bundle: Masculine + Masculine,0.05,7.8500000000000005
+70,2951,Masculine,Sportswear,Masculine,Sweaters and Sweatshirts,United States,1,66.5,Bundle: Masculine + Masculine,0.05,3.325
+72,212,Masculine,Accessories,Feminine,Shirts and Blouses,United States,1,269.0,Bundle: Masculine + Feminine,0.05,13.450000000000001
+72,951,Masculine,Accessories,Masculine,Shirts,United States,1,269.0,Bundle: Masculine + Masculine,0.05,13.450000000000001
+72,1858,Masculine,Accessories,Masculine,Coats and Blazers,United States,1,269.0,Bundle: Masculine + Masculine,0.05,13.450000000000001
+72,2379,Masculine,Accessories,Masculine,Sweaters and Sweatshirts,United States,1,269.0,Bundle: Masculine + Masculine,0.05,13.450000000000001
+72,2486,Masculine,Accessories,Masculine,Pants and Jeans,United States,1,269.0,Bundle: Masculine + Masculine,0.05,13.450000000000001
+72,2513,Masculine,Accessories,Masculine,Suits and Blazers,United States,1,269.0,Bundle: Masculine + Masculine,0.05,13.450000000000001
+76,298,Children,Sweaters,Masculine,Coats and Blazers,France,1,177.87,Bundle: Children + Masculine,0.05,8.893500000000001
+76,421,Children,Sweaters,Feminine,T-shirts and Tops,France,1,177.87,Bundle: Children + Feminine,0.05,8.893500000000001
+76,692,Children,Sweaters,Masculine,Pants and Jeans,France,1,177.87,Bundle: Children + Masculine,0.05,8.893500000000001
+76,2166,Children,Sweaters,Feminine,Suits and Sets,France,1,177.87,Bundle: Children + Feminine,0.05,8.893500000000001
+76,2419,Children,Sweaters,Feminine,Coats and Blazers,France,1,177.87,Bundle: Children + Feminine,0.05,8.893500000000001
+81,616,Feminine,Dresses and Jumpsuits,Masculine,Sportswear,中国,1,996.0,Bundle: Feminine + Masculine,0.05,49.800000000000004
+81,1640,Feminine,Dresses and Jumpsuits,Feminine,Sweaters and Knitwear,España,1,128.1,Bundle: Feminine + Feminine,0.05,6.405
+81,2241,Feminine,Dresses and Jumpsuits,Feminine,T-shirts and Tops,España,1,128.1,Bundle: Feminine + Feminine,0.05,6.405
+81,2287,Feminine,Dresses and Jumpsuits,Children,Pajamas,中国,1,996.0,Bundle: Feminine + Children,0.05,49.800000000000004
+82,471,Feminine,Shirts and Blouses,Feminine,Dresses and Jumpsuits,Portugal,1,356.65,Bundle: Feminine + Feminine,0.05,17.8325
+82,511,Feminine,Shirts and Blouses,Masculine,Suits and Blazers,Portugal,1,356.65,Bundle: Feminine + Masculine,0.05,17.8325
+82,740,Feminine,Shirts and Blouses,Masculine,Coats and Blazers,中国,1,671.5,Bundle: Feminine + Masculine,0.05,33.575
+82,1079,Feminine,Shirts and Blouses,Masculine,Sweaters and Sweatshirts,Portugal,1,356.65,Bundle: Feminine + Masculine,0.05,17.8325
+82,1828,Feminine,Shirts and Blouses,Feminine,Suits and Sets,Portugal,1,356.65,Bundle: Feminine + Feminine,0.05,17.8325
+82,2089,Feminine,Shirts and Blouses,Feminine,Sportswear,Portugal,1,356.65,Bundle: Feminine + Feminine,0.05,17.8325

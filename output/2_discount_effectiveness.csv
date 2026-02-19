@@ -1,0 +1,8 @@
+Discount_Desc,Avg_Discount,Revenue,Units,Margin,Revenue_Uplift,Units_Uplift,Margin_Drop_Pct,Classification,Recommendation
+60% discount during our Black Friday Mega Sale,0.6,1915051.7,40469,1204128.68,-0.9970728726606116,-0.9930459888523433,0.9978264659182938,Volume-only,Tweak (reduce discount or target)
+50% discount during our Holiday Season Sale,0.5,63596453.05,1044435,45216952.28,-0.9027937906789778,-0.8205289818625904,0.9183803288769203,Volume-only,Tweak (reduce discount or target)
+45% discount during our Fall Collection Launch,0.45,2779129.06,34637,2043874.36,-0.9957521435837924,-0.9940481335313107,0.9963106679095246,Volume-only,Tweak (reduce discount or target)
+40% discount during our New Year Winter Sale,0.4,1805730.35,25183,1178376.82,-0.997239968678105,-0.9956726664179634,0.9978729497752991,Volume-only,Tweak (reduce discount or target)
+35% discount during our Early Spring Collection Refresh,0.35,4350756.43,46407,3351914.76,-0.9933499350992601,-0.9920256296095948,0.9939495661129553,Volume-only,Tweak (reduce discount or target)
+25% discount during our Mid-Spring Refresh Sale,0.25,1093559.87,21930,873220.75,-0.9983285104038001,-0.99623164732343,0.9984237772154234,Volume-only,Tweak (reduce discount or target)
+20% discount during our Autumn Essentials Sale,0.2,2961492.4,27491,2507819.09,-0.9954734039976934,-0.9952760700669592,0.9954732161492335,Volume-only,Tweak (reduce discount or target)
